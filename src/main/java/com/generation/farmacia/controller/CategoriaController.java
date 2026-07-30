@@ -20,6 +20,7 @@ import org.springframework.web.server.ResponseStatusException;
 
 import com.generation.farmacia.model.Categoria;
 import com.generation.farmacia.repository.CategoriaRepository;
+import com.generation.farmacia.repository.ProdutoRepository;
 
 import jakarta.validation.Valid;
 
@@ -30,6 +31,8 @@ public class CategoriaController {
 
 	@Autowired
     private CategoriaRepository categoriaRepository;
+	@Autowired
+	private ProdutoRepository produtoRepository;
 
     @GetMapping
     public ResponseEntity<List<Categoria>> getAll(){
